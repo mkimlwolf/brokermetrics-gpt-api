@@ -1,0 +1,6 @@
+@BrokerMetrics.Gpt.Api_HostAddress = http://localhost:5276
+
+GET {{BrokerMetrics.Gpt.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
